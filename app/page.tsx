@@ -10,6 +10,8 @@ import Process from '@/components/sections/Process';
 import Showcase from '@/components/sections/Showcase';
 import FAQ from '@/components/sections/FAQ';
 import CTASection from '@/components/sections/CTASection';
+import Estimator from '@/components/sections/Estimator';
+import Comparison from '@/components/sections/Comparison';
 import Modal from '@/components/ui/Modal';
 import Chatbot from '@/components/ui/Chatbot';
 
@@ -23,6 +25,8 @@ export default function Home() {
     { label: 'Características', href: '#features' },
     { label: 'Proceso', href: '#process' },
     { label: 'Portafolio', href: '#showcase' },
+    { label: 'Comparativa', href: '#comparison' },
+    { label: 'Cotizador', href: '#estimator' },
     { label: 'Preguntas', href: '#faq' },
     { label: 'Contacto', href: '#contact' },
   ] as const;
@@ -69,6 +73,10 @@ export default function Home() {
         <Process />
 
         <Showcase />
+
+        <Comparison />
+
+        <Estimator />
 
         <FAQ />
 

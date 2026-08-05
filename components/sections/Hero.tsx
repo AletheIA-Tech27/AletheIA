@@ -28,6 +28,13 @@ export default function Hero({
     right: 'items-end',
   };
 
+  const handleSecondaryCtaClick = () => {
+    const target = document.getElementById('showcase');
+    if (target) {
+      target.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
   return (
     <section
       className={cn(
@@ -106,7 +113,7 @@ export default function Hero({
                 <Button
                   variant={primaryCta.variant || 'primary'}
                   size="lg"
-                  onClick={onPrimaryCtaClick || (() => window.open(primaryCta.href, '_blank', 'noopener,noreferrer'))}
+                  onClick={onPrimaryCtaClick || (() => {})}
                 >
                   {primaryCta.label}
                 </Button>
@@ -117,7 +124,7 @@ export default function Hero({
                 <Button
                   variant={secondaryCta.variant || 'outline'}
                   size="lg"
-                  onClick={() => window.open(secondaryCta.href, '_blank', 'noopener,noreferrer')}
+                  onClick={handleSecondaryCtaClick}
                 >
                   {secondaryCta.label}
                 </Button>
