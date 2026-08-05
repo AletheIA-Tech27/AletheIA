@@ -6,6 +6,9 @@ import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import Hero from '@/components/sections/Hero';
 import Features from '@/components/sections/Features';
+import Process from '@/components/sections/Process';
+import Showcase from '@/components/sections/Showcase';
+import FAQ from '@/components/sections/FAQ';
 import CTASection from '@/components/sections/CTASection';
 import Modal from '@/components/ui/Modal';
 
@@ -17,6 +20,9 @@ export default function Home() {
     { label: 'Home', href: '#home' },
     { label: 'Services', href: '#services' },
     { label: 'Features', href: '#features' },
+    { label: 'Process', href: '#process' },
+    { label: 'Showcase', href: '#showcase' },
+    { label: 'FAQ', href: '#faq' },
     { label: 'Contact', href: '#contact' },
   ] as const;
 
@@ -58,6 +64,12 @@ export default function Home() {
           layout="grid"
           columns={3}
         />
+
+        <Process />
+
+        <Showcase />
+
+        <FAQ />
 
         <CTASection
           title="¿Listo para construir algo increíble?"
