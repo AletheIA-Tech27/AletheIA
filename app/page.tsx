@@ -11,6 +11,7 @@ import Showcase from '@/components/sections/Showcase';
 import FAQ from '@/components/sections/FAQ';
 import CTASection from '@/components/sections/CTASection';
 import Modal from '@/components/ui/Modal';
+import Chatbot from '@/components/ui/Chatbot';
 
 export default function Home() {
   const { business, features } = siteConfig;
@@ -106,6 +107,8 @@ export default function Home() {
         title="Start Your Project"
         description="Tell us about your project and we'll get back to you within 24 hours."
       />
+
+      <Chatbot />
     </>
   );
 }

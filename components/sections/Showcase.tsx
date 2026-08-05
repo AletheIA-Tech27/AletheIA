@@ -1,4 +1,3 @@
-import { useState } from 'react';
 import { cn } from '@/lib/utils';
 import { motion } from 'framer-motion';
 import Container from '@/components/layout/Container';
@@ -20,21 +19,21 @@ const showcaseProjects: ShowcaseProject[] = [
     title: 'AI-Powered E-commerce Platform',
     description: 'A Next.js e-commerce platform with personalized product recommendations powered by OpenAI embeddings.',
     technologies: ['Next.js', 'OpenAI', 'Tailwind'],
-    image: '/images/showcase-1.jpg',
+    image: 'https://images.unsplash.com/photo-1488590268684-2b87c4f3e3f0?auto=format&fit=crop&w=800&h=600&q=80',
   },
   {
     id: 'project-2',
     title: 'Autonomous Customer Support Agent',
     description: 'A conversational AI agent that handles 80% of customer inquiries with zero human intervention.',
     technologies: ['React', 'OpenAI', 'LangChain'],
-    image: '/images/showcase-2.jpg',
+    image: 'https://images.unsplash.com/photo-1507003211169-d6e3db2d7d3b?auto=format&fit=crop&w=800&h=600&q=80',
   },
   {
     id: 'project-3',
     title: 'Real-time Analytics Dashboard',
     description: 'A minimalist dashboard for monitoring AI model performance with live data visualization.',
     technologies: ['Next.js', 'Chart.js', 'Tailwind'],
-    image: '/images/showcase-3.jpg',
+    image: 'https://images.unsplash.com/photo-1551288048-b9347fcc0b5f?auto=format&fit=crop&w=800&h=600&q=80',
   },
 ];
 
@@ -76,10 +75,13 @@ export default function Showcase() {
               transition={{ duration: 0.6, ease: [0.25, 0.1, 0.25, 1], delay: index * 0.15 }}
             >
               <div className="group relative h-full overflow-hidden rounded-xl border border-gray-200 bg-white/30 dark:border-gray-800 dark:bg-gray-900/30 backdrop-blur-sm transition-all duration-300 hover:border-blue-300 hover:shadow-2xl dark:hover:border-blue-500/50">
-                <div className="aspect-w-16 aspect-h-9 bg-gradient-to-br from-blue-100 to-indigo-100 dark:from-blue-900/30 dark:to-indigo-900/30">
-                  <div className="flex h-full w-full items-center justify-center">
-                    <Icon name="star" size="lg" className="text-blue-600 dark:text-blue-400" />
-                  </div>
+                <div className="relative aspect-[16/9] overflow-hidden">
+                  <img
+                    src={project.image}
+                    alt={project.title}
+                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
                 </div>
                 <div className="p-6">
                   <Typography variant="h4" className="mb-2">
