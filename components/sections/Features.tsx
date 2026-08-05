@@ -80,7 +80,7 @@ export default function Features({
               >
                 <div className="flex flex-col items-center gap-3 text-center">
                   {feature.icon && (
-                    <div className="flex h-12 w-12 items-center justify-center rounded-full bg-blue-100 text-blue-600 dark:bg-blue-900/30 dark:text-blue-400 transition-colors group-hover:bg-blue-200 dark:group-hover:bg-blue-900/50">
+                    <div className="flex h-12 w-12 items-center justify-center rounded-full bg-orange-100 text-orange-600 dark:bg-orange-900/30 dark:text-orange-400 transition-colors group-hover:bg-orange-200 dark:group-hover:bg-orange-900/50">
                       <Icon name={featureIcons[feature.id] || feature.icon} size="lg" />
                     </div>
                   )}

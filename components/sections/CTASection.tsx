@@ -16,7 +16,7 @@ export default function CTASection({
   const backgroundClasses = {
     white: 'bg-white text-gray-900',
     gray: 'bg-gray-100 text-gray-900',
-    primary: 'bg-gradient-to-br from-blue-900 via-blue-800 to-indigo-900 text-white',
+    primary: 'bg-gradient-to-br from-orange-900 via-orange-800 to-amber-900 text-white',
     secondary: 'bg-gray-900 text-white',
   };
 
@@ -27,8 +27,8 @@ export default function CTASection({
         backgroundClasses[background],
       )}
     >
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[500px] h-[500px] bg-blue-500/10 rounded-full blur-3xl" />
-      <div className="absolute bottom-0 right-1/4 w-[300px] h-[300px] bg-indigo-500/10 rounded-full blur-3xl" />
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[500px] h-[500px] bg-orange-500/10 rounded-full blur-3xl" />
+      <div className="absolute bottom-0 right-1/4 w-[300px] h-[300px] bg-amber-500/10 rounded-full blur-3xl" />
 
       <Container maxWidth="7xl" className="relative z-10">
         <motion.div
@@ -36,7 +36,7 @@ export default function CTASection({
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.8, ease: 'easeOut' }}
+          transition={{ duration: 0.8, ease: [0.25, 0.1, 0.25, 1] }}
         >
           <Typography variant="h2" className="text-3xl font-bold sm:text-4xl">
             {title}

@@ -5,10 +5,10 @@ const baseClasses =
   'inline-flex items-center justify-center rounded-md font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50';
 
 const variantClasses: Record<NonNullable<ButtonProps['variant']>, string> = {
-  primary: 'bg-blue-600 text-white hover:bg-blue-700',
+  primary: 'bg-orange-500 text-white hover:bg-orange-600 shadow-lg shadow-orange-500/20',
   secondary: 'bg-gray-600 text-white hover:bg-gray-700',
-  outline: 'border border-blue-600 text-blue-600 hover:bg-blue-50',
-  ghost: 'text-blue-600 hover:bg-blue-50',
+  outline: 'border border-orange-500 text-orange-500 hover:bg-orange-50',
+  ghost: 'text-orange-500 hover:bg-orange-50',
   destructive: 'bg-red-600 text-white hover:bg-red-700',
 };
 

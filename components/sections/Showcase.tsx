@@ -19,21 +19,21 @@ const showcaseProjects: ShowcaseProject[] = [
     title: 'AI-Powered E-commerce Platform',
     description: 'A Next.js e-commerce platform with personalized product recommendations powered by OpenAI embeddings.',
     technologies: ['Next.js', 'OpenAI', 'Tailwind'],
-    image: 'https://images.unsplash.com/photo-1488590268684-2b87c4f3e3f0?auto=format&fit=crop&w=800&h=600&q=80',
+    image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1000',
   },
   {
     id: 'project-2',
     title: 'Autonomous Customer Support Agent',
     description: 'A conversational AI agent that handles 80% of customer inquiries with zero human intervention.',
     technologies: ['React', 'OpenAI', 'LangChain'],
-    image: 'https://images.unsplash.com/photo-1507003211169-d6e3db2d7d3b?auto=format&fit=crop&w=800&h=600&q=80',
+    image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1000',
   },
   {
     id: 'project-3',
     title: 'Real-time Analytics Dashboard',
     description: 'A minimalist dashboard for monitoring AI model performance with live data visualization.',
     technologies: ['Next.js', 'Chart.js', 'Tailwind'],
-    image: 'https://images.unsplash.com/photo-1551288048-b9347fcc0b5f?auto=format&fit=crop&w=800&h=600&q=80',
+    image: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1000',
   },
 ];
 
@@ -74,7 +74,7 @@ export default function Showcase() {
               viewport={{ once: true }}
               transition={{ duration: 0.6, ease: [0.25, 0.1, 0.25, 1], delay: index * 0.15 }}
             >
-              <div className="group relative h-full overflow-hidden rounded-xl border border-gray-200 bg-white/30 dark:border-gray-800 dark:bg-gray-900/30 backdrop-blur-sm transition-all duration-300 hover:border-blue-300 hover:shadow-2xl dark:hover:border-blue-500/50">
+              <div className="group relative h-full overflow-hidden rounded-xl border border-gray-200 bg-white/30 dark:border-gray-800 dark:bg-gray-900/30 backdrop-blur-sm transition-all duration-300 hover:border-orange-300 hover:shadow-2xl dark:hover:border-orange-500/50">
                 <div className="relative aspect-[16/9] overflow-hidden">
                   <img
                     src={project.image}

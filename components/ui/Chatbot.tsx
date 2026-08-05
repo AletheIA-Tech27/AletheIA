@@ -105,14 +105,14 @@ export default function Chatbot() {
       {/* Floating Toggle Button */}
       <motion.button
         onClick={() => setIsOpen(!isOpen)}
-        className="fixed bottom-6 right-6 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-gradient-to-br from-blue-600 to-indigo-700 text-white shadow-2xl transition-all duration-300 hover:scale-110 hover:shadow-blue-500/40"
+        className="fixed bottom-6 right-6 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-gradient-to-br from-orange-500 to-amber-600 text-white shadow-2xl transition-all duration-300 hover:scale-110"
         whileHover={{ scale: 1.1 }}
         whileTap={{ scale: 0.95 }}
         animate={{
           boxShadow: [
-            '0 0 0 0px rgba(59, 130, 246, 0.5)',
-            '0 0 0 8px rgba(59, 130, 246, 0)',
-            '0 0 0 0px rgba(59, 130, 246, 0)',
+            '0 0 0 0px rgba(249, 115, 22, 0.5)',
+            '0 0 0 8px rgba(249, 115, 22, 0)',
+            '0 0 0 0px rgba(249, 115, 22, 0)',
           ],
         }}
         transition={{ duration: 2, repeat: Infinity }}
@@ -157,7 +157,7 @@ export default function Chatbot() {
               {/* Header */}
               <div className="flex items-center justify-between border-b border-gray-700 px-4 py-3">
                 <div className="flex items-center gap-2">
-                  <div className="flex h-8 w-8 items-center justify-center rounded-full bg-gradient-to-br from-blue-500 to-indigo-600">
+                  <div className="flex h-8 w-8 items-center justify-center rounded-full bg-gradient-to-br from-orange-500 to-amber-600">
                     <Icon name="star" size="sm" />
                   </div>
                   <div>
@@ -187,7 +187,7 @@ export default function Chatbot() {
                     className={cn(
                       'max-w-[80%] rounded-lg px-3 py-2 text-sm',
                       message.isUser
-                        ? 'ml-auto bg-blue-600 text-white'
+                        ? 'ml-auto bg-orange-500 text-white'
                         : 'bg-gray-800 text-gray-200',
                     )}
                   >
@@ -215,13 +215,13 @@ export default function Chatbot() {
                     onChange={(e) => setInputValue(e.target.value)}
                     onKeyDown={handleKeyDown}
                     placeholder="Escribe tu mensaje..."
-                    className="flex-1 rounded-md border border-gray-600 bg-gray-800 px-3 py-2 text-sm text-gray-100 placeholder-gray-500 focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
+                    className="flex-1 rounded-md border border-gray-600 bg-gray-800 px-3 py-2 text-sm text-gray-100 placeholder-gray-500 focus:border-orange-500 focus:outline-none focus:ring-1 focus:ring-orange-500"
                   />
                   <button
                     type="button"
                     onClick={handleSendMessage}
                     disabled={!inputValue.trim() || isTyping}
-                    className="rounded-md bg-blue-600 px-3 py-2 text-sm font-medium text-white transition-colors hover:bg-blue-700 disabled:opacity-50"
+                    className="rounded-md bg-orange-500 px-3 py-2 text-sm font-medium text-white transition-colors hover:bg-orange-600 disabled:opacity-50"
                   >
                     <Icon name="check" size="sm" />
                   </button>

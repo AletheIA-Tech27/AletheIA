@@ -72,7 +72,7 @@ export default function FAQ() {
                     animate={{ rotate: openId === item.id ? 180 : 0 }}
                     transition={{ duration: 0.3 }}
                   >
-                    <Icon name="chevron-down" size="md" />
+                    <Icon name="chevron-down" size="md" className="text-orange-500" />
                   </motion.div>
                 </button>
                 <AnimatePresence initial={false}>

@@ -41,7 +41,7 @@ const ProcessStep = ({ step, index }: { step: ProcessStep; index: number }) => (
     transition={{ duration: 0.6, ease: [0.25, 0.1, 0.25, 1], delay: index * 0.15 }}
   >
     <motion.div
-      className="relative mb-6 flex h-16 w-16 items-center justify-center rounded-full bg-blue-100 text-blue-600 dark:bg-blue-900/30 dark:text-blue-400 transition-all duration-300 group-hover:scale-110 group-hover:bg-blue-200 dark:group-hover:bg-blue-900/50"
+      className="relative mb-6 flex h-16 w-16 items-center justify-center rounded-full bg-orange-100 text-orange-600 dark:bg-orange-900/30 dark:text-orange-400 transition-all duration-300 group-hover:scale-110 group-hover:bg-orange-200 dark:group-hover:bg-orange-900/50"
       whileHover={{ rotate: 5 }}
     >
       <Icon name={step.icon} size="lg" />

@@ -36,9 +36,9 @@ export default function Hero({
       )}
     >
       {/* Dark mesh gradient background */}
-      <div className="absolute inset-0 bg-gradient-to-br from-blue-950 via-blue-900 to-indigo-950" />
-      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-blue-500/20 rounded-full blur-3xl" />
-      <div className="absolute bottom-1/4 right-1/4 w-[400px] h-[400px] bg-indigo-500/15 rounded-full blur-3xl" />
+      <div className="absolute inset-0 bg-gradient-to-br from-gray-950 via-gray-900 to-orange-950" />
+      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-orange-500/20 rounded-full blur-3xl" />
+      <div className="absolute bottom-1/4 right-1/4 w-[400px] h-[400px] bg-amber-500/15 rounded-full blur-3xl" />
 
       {backgroundVideo && (
         <video
@@ -76,13 +76,13 @@ export default function Hero({
           transition={{ duration: 0.8, ease: 'easeOut' }}
         >
           {subtitle && (
-            <Typography variant="overline" color="muted" className="tracking-wider text-blue-300">
+            <Typography variant="overline" color="muted" className="tracking-wider text-orange-300">
               {subtitle}
             </Typography>
           )}
           <Typography
             variant="h1"
-            className="text-4xl font-extrabold tracking-tight sm:text-5xl bg-clip-text text-transparent bg-gradient-to-b from-white to-blue-300"
+            className="text-4xl font-extrabold tracking-tight sm:text-5xl bg-clip-text text-transparent bg-gradient-to-b from-white to-orange-300"
           >
             {title}
           </Typography>

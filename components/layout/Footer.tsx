@@ -24,17 +24,24 @@ export default function Footer({ businessName, contact, socialLinks, navigation,
           <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
             {/* Business Info */}
             <div className="space-y-4">
-              <Typography variant="h4" color="default">
-                {businessName}
-              </Typography>
+              <div className="flex items-center gap-2">
+                <svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M20 6L32 30H24M20 6L8 30H16" stroke="#F97316" strokeWidth="1.5" strokeLinecap="round" />
+                  <path d="M20 16L24 22L20 28L16 22L20 16Z" fill="#FB923C" fillOpacity="0.9" />
+                  <circle cx="20" cy="22" r="1.5" fill="#FFFFFF" />
+                </svg>
+                <Typography variant="h4" className="text-gray-900 dark:text-gray-100">
+                  Alethe<span className="text-orange-500">IA</span>
+                </Typography>
+              </div>
               {contact && (
                 <div className="space-y-2 text-sm text-gray-600 dark:text-gray-400">
                   {contact.email && (
                     <div className="flex items-center gap-2">
-                      <Icon name="mail" size="sm" />
+                      <Icon name="mail" size="sm" className="text-orange-500" />
                       <a
                         href={`mailto:${contact.email}`}
-                        className="hover:text-blue-600 dark:hover:text-blue-400"
+                        className="hover:text-orange-600 dark:hover:text-orange-400"
                       >
                         {contact.email}
                       </a>
@@ -42,10 +49,10 @@ export default function Footer({ businessName, contact, socialLinks, navigation,
                   )}
                   {contact.phone && (
                     <div className="flex items-center gap-2">
-                      <Icon name="phone" size="sm" />
+                      <Icon name="phone" size="sm" className="text-orange-500" />
                       <a
                         href={`tel:${contact.phone}`}
-                        className="hover:text-blue-600 dark:hover:text-blue-400"
+                        className="hover:text-orange-600 dark:hover:text-orange-400"
                       >
                         {contact.phone}
                       </a>
@@ -53,7 +60,7 @@ export default function Footer({ businessName, contact, socialLinks, navigation,
                   )}
                   {contact.address && (
                     <div className="flex items-start gap-2">
-                      <Icon name="map-pin" size="sm" className="mt-0.5" />
+                      <Icon name="map-pin" size="sm" className="mt-0.5 text-orange-500" />
                       <span>{contact.address}</span>
                     </div>
                   )}
@@ -64,7 +71,7 @@ export default function Footer({ businessName, contact, socialLinks, navigation,
             {/* Navigation Links */}
             {navigation && navigation.length > 0 && (
               <div className="space-y-4">
-                <Typography variant="h5" color="default">
+                <Typography variant="h5" className="text-gray-900 dark:text-gray-100">
                   Navigation
                 </Typography>
                 <nav className="flex flex-col space-y-2">
@@ -72,7 +79,7 @@ export default function Footer({ businessName, contact, socialLinks, navigation,
                     <a
                       key={item.href}
                       href={item.href}
-                      className="text-sm text-gray-600 transition-colors hover:text-blue-600 dark:text-gray-400 dark:hover:text-blue-400"
+                      className="text-sm text-gray-600 transition-colors hover:text-orange-600 dark:text-gray-400 dark:hover:text-orange-400"
                     >
                       {item.label}
                     </a>
@@ -84,7 +91,7 @@ export default function Footer({ businessName, contact, socialLinks, navigation,
             {/* Social Links */}
             {socialLinks && socialLinks.length > 0 && (
               <div className="space-y-4">
-                <Typography variant="h5" color="default">
+                <Typography variant="h5" className="text-gray-900 dark:text-gray-100">
                   Follow Us
                 </Typography>
                 <div className="flex gap-3">
@@ -94,7 +101,7 @@ export default function Footer({ businessName, contact, socialLinks, navigation,
                       href={link.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex h-9 w-9 items-center justify-center rounded-full bg-gray-200 text-gray-700 transition-colors hover:bg-blue-600 hover:text-white dark:bg-gray-800 dark:text-gray-300"
+                      className="flex h-9 w-9 items-center justify-center rounded-full bg-gray-200 text-gray-700 transition-colors hover:bg-orange-600 hover:text-white dark:bg-gray-800 dark:text-gray-300"
                       aria-label={link.platform}
                     >
                       <Icon
@@ -109,7 +116,7 @@ export default function Footer({ businessName, contact, socialLinks, navigation,
 
             {/* Contact CTA */}
             <div className="space-y-4">
-              <Typography variant="h5" color="default">
+              <Typography variant="h5" className="text-gray-900 dark:text-gray-100">
                 Get in Touch
               </Typography>
               <Typography variant="body" color="muted">

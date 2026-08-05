@@ -1,5 +1,3 @@
-"use client";
-
 import { useState } from 'react';
 import { HeaderProps } from '@/types/components';
 import { cn } from '@/lib/utils';
@@ -16,11 +14,17 @@ export default function Header({ businessName, logo, navigation, contactInfo }: 
         <div className="flex h-16 items-center justify-between">
           {/* Logo / Business Name */}
           <div className="flex items-center gap-3">
-            {logo && (
+            {logo ? (
               <img src={logo} alt={businessName} className="h-8 w-auto" />
+            ) : (
+              <svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M20 6L32 30H24M20 6L8 30H16" stroke="#F97316" strokeWidth="1.5" strokeLinecap="round" />
+                <path d="M20 16L24 22L20 28L16 22L20 16Z" fill="#FB923C" fillOpacity="0.9" />
+                <circle cx="20" cy="22" r="1.5" fill="#FFFFFF" />
+              </svg>
             )}
             <span className="text-xl font-bold text-gray-900 dark:text-gray-100">
-              {businessName}
+              Alethe<span className="text-orange-500">IA</span>
             </span>
           </div>
 
@@ -30,7 +34,7 @@ export default function Header({ businessName, logo, navigation, contactInfo }: 
               <a
                 key={item.href}
                 href={item.href}
-                className="text-sm font-medium text-gray-700 transition-colors hover:text-blue-600 dark:text-gray-300 dark:hover:text-blue-400"
+                className="text-sm font-medium text-gray-700 transition-colors hover:text-orange-600 dark:text-gray-300 dark:hover:text-orange-400"
               >
                 {item.label}
               </a>
@@ -43,7 +47,7 @@ export default function Header({ businessName, logo, navigation, contactInfo }: 
               {contactInfo.phone && (
                 <a
                   href={`tel:${contactInfo.phone}`}
-                  className="flex items-center gap-1 text-sm text-gray-700 hover:text-blue-600 dark:text-gray-300 dark:hover:text-blue-400"
+                  className="flex items-center gap-1 text-sm text-gray-700 hover:text-orange-600 dark:text-gray-300 dark:hover:text-orange-400"
                 >
                   <Icon name="phone" size="sm" />
                   {contactInfo.phone}
@@ -52,7 +56,7 @@ export default function Header({ businessName, logo, navigation, contactInfo }: 
               {contactInfo.email && (
                 <a
                   href={`mailto:${contactInfo.email}`}
-                  className="flex items-center gap-1 text-sm text-gray-700 hover:text-blue-600 dark:text-gray-300 dark:hover:text-blue-400"
+                  className="flex items-center gap-1 text-sm text-gray-700 hover:text-orange-600 dark:text-gray-300 dark:hover:text-orange-400"
                 >
                   <Icon name="mail" size="sm" />
                   {contactInfo.email}
@@ -65,7 +69,7 @@ export default function Header({ businessName, logo, navigation, contactInfo }: 
           <button
             type="button"
             onClick={() => setMenuOpen(!menuOpen)}
-            className="md:hidden p-2 text-gray-700 hover:text-blue-600 dark:text-gray-300 dark:hover:text-blue-400 focus:outline-none focus:ring-2 focus:ring-blue-600"
+            className="md:hidden p-2 text-gray-700 hover:text-orange-600 dark:text-gray-300 dark:hover:text-orange-400 focus:outline-none focus:ring-2 focus:ring-orange-600"
             aria-label={menuOpen ? 'Close menu' : 'Open menu'}
           >
             {menuOpen ? <Icon name="x" size="lg" /> : <Icon name="menu" size="lg" />}
@@ -80,7 +84,7 @@ export default function Header({ businessName, logo, navigation, contactInfo }: 
                 <a
                   key={item.href}
                   href={item.href}
-                  className="px-4 py-2 text-sm font-medium text-gray-700 transition-colors hover:bg-gray-50 hover:text-blue-600 dark:text-gray-300 dark:hover:bg-gray-800 dark:hover:text-blue-400"
+                  className="px-4 py-2 text-sm font-medium text-gray-700 transition-colors hover:bg-gray-50 hover:text-orange-600 dark:text-gray-300 dark:hover:bg-gray-800 dark:hover:text-orange-400"
                   onClick={() => setMenuOpen(false)}
                 >
                   {item.label}
@@ -92,7 +96,7 @@ export default function Header({ businessName, logo, navigation, contactInfo }: 
                 {contactInfo.phone && (
                   <a
                     href={`tel:${contactInfo.phone}`}
-                    className="flex items-center gap-2 text-sm text-gray-700 hover:text-blue-600 dark:text-gray-300 dark:hover:text-blue-400"
+                    className="flex items-center gap-2 text-sm text-gray-700 hover:text-orange-600 dark:text-gray-300 dark:hover:text-orange-400"
                   >
                     <Icon name="phone" size="sm" />
                     {contactInfo.phone}
@@ -101,7 +105,7 @@ export default function Header({ businessName, logo, navigation, contactInfo }: 
                 {contactInfo.email && (
                   <a
                     href={`mailto:${contactInfo.email}`}
-                    className="flex items-center gap-2 text-sm text-gray-700 hover:text-blue-600 dark:text-gray-300 dark:hover:text-blue-400"
+                    className="flex items-center gap-2 text-sm text-gray-700 hover:text-orange-600 dark:text-gray-300 dark:hover:text-orange-400"
                   >
                     <Icon name="mail" size="sm" />
                     {contactInfo.email}

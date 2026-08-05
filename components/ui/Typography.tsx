@@ -15,7 +15,7 @@ const variantClasses: Record<NonNullable<TypographyProps['variant']>, string> = 
 
 const colorClasses: Record<NonNullable<TypographyProps['color']>, string> = {
   default: '',
-  primary: 'text-blue-600',
+  primary: 'text-orange-500',
   secondary: 'text-gray-600',
   muted: 'text-gray-500',
 };
