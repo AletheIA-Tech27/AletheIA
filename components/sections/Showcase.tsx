@@ -16,22 +16,22 @@ interface ShowcaseProject {
 const showcaseProjects: ShowcaseProject[] = [
   {
     id: 'project-1',
-    title: 'AI-Powered E-commerce Platform',
-    description: 'A Next.js e-commerce platform with personalized product recommendations powered by OpenAI embeddings.',
+    title: 'Plataforma E-commerce de Alto Rendimiento',
+    description: 'Una plataforma de e-commerce con recomendaciones personalizadas impulsadas por sistemas inteligentes.',
     technologies: ['Next.js', 'OpenAI', 'Tailwind'],
     image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1000',
   },
   {
     id: 'project-2',
-    title: 'Autonomous Customer Support Agent',
-    description: 'A conversational AI agent that handles 80% of customer inquiries with zero human intervention.',
+    title: 'Sistema de Atención y Captación Digital',
+    description: 'Un agente conversacional que maneja el 80% de las consultas de clientes sin intervención manual.',
     technologies: ['React', 'OpenAI', 'LangChain'],
     image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1000',
   },
   {
     id: 'project-3',
-    title: 'Real-time Analytics Dashboard',
-    description: 'A minimalist dashboard for monitoring AI model performance with live data visualization.',
+    title: 'Panel de Analítica y Control en Tiempo Real',
+    description: 'Un panel minimalista para monitorear el rendimiento de sistemas avanzados con visualización de datos en vivo.',
     technologies: ['Next.js', 'Chart.js', 'Tailwind'],
     image: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1000',
   },
@@ -58,10 +58,10 @@ export default function Showcase() {
           transition={{ duration: 0.6, ease: [0.25, 0.1, 0.25, 1] }}
         >
           <Typography variant="overline" color="muted" className="tracking-wider">
-            Soluciones
+            Proyectos recientes
           </Typography>
           <Typography variant="h2" className="text-3xl font-bold sm:text-4xl">
-            Casos de Uso
+            Proyectos recientes
           </Typography>
         </motion.div>
 
@@ -74,7 +74,7 @@ export default function Showcase() {
               viewport={{ once: true }}
               transition={{ duration: 0.6, ease: [0.25, 0.1, 0.25, 1], delay: index * 0.15 }}
             >
-              <div className="group relative h-full overflow-hidden rounded-xl border border-gray-200 bg-white/30 dark:border-gray-800 dark:bg-gray-900/30 backdrop-blur-sm transition-all duration-300 hover:border-orange-300 hover:shadow-2xl dark:hover:border-orange-500/50">
+              <div className="group relative h-full overflow-hidden rounded-xl border border-gray-200 bg-white/30 dark:border-gray-800 dark:bg-gray-900/30 backdrop-blur-sm transition-all duration-300 hover:border-orange-500/50 hover:shadow-[0_0_25px_rgba(249,115,22,0.15)] dark:hover:border-orange-500/50">
                 <div className="relative aspect-[16/9] overflow-hidden">
                   <img
                     src={project.image}

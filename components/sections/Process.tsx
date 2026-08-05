@@ -14,20 +14,20 @@ interface ProcessStep {
 const processSteps: ProcessStep[] = [
   {
     number: '01',
-    title: 'Descubrimiento',
-    description: 'Analizamos tus necesidades, objetivos y público objetivo para definir la estrategia digital ideal.',
+    title: 'Estrategia & Arquitectura',
+    description: 'Definimos la estructura y los objetivos de conversión de tu sitio.',
     icon: 'search',
   },
   {
     number: '02',
-    title: 'Desarrollo e Integración IA',
-    description: 'Construimos tu solución con arquitectura limpia, integrando modelos de IA a la medida.',
+    title: 'Diseño & Desarrollo',
+    description: 'Construimos tu plataforma con tecnología moderna y código limpio.',
     icon: 'star',
   },
   {
     number: '03',
-    title: 'Despliegue & Escalabilidad',
-    description: 'Lanzamos tu producto al mundo con infraestructura escalable y monitoreo continuo.',
+    title: 'Lanzamiento & Optimización',
+    description: 'Desplegamos tu sitio y aseguramos su rendimiento continuo.',
     icon: 'rocket',
   },
 ];
@@ -73,7 +73,7 @@ export default function Process() {
             Nuestra Metodología
           </Typography>
           <Typography variant="h2" className="text-3xl font-bold sm:text-4xl">
-            Cómo trabajamos
+            Un proceso claro de principio a fin
           </Typography>
         </motion.div>
 

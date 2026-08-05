@@ -76,7 +76,7 @@ export default function Features({
             >
               <Card
                 title={feature.title}
-                className="group relative border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 transition-all duration-300 hover:shadow-xl hover:-translate-y-1"
+                className="group relative border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 transition-all duration-300 hover:border-orange-500/50 hover:shadow-[0_0_25px_rgba(249,115,22,0.15)] hover:-translate-y-1"
               >
                 <div className="flex flex-col items-center gap-3 text-center">
                   {feature.icon && (

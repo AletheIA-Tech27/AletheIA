@@ -18,13 +18,13 @@ export default function Home() {
   const [isModalOpen, setIsModalOpen] = useState(false);
 
   const navigation = [
-    { label: 'Home', href: '#home' },
-    { label: 'Services', href: '#services' },
-    { label: 'Features', href: '#features' },
-    { label: 'Process', href: '#process' },
-    { label: 'Showcase', href: '#showcase' },
-    { label: 'FAQ', href: '#faq' },
-    { label: 'Contact', href: '#contact' },
+    { label: 'Inicio', href: '#home' },
+    { label: 'Servicios', href: '#services' },
+    { label: 'Características', href: '#features' },
+    { label: 'Proceso', href: '#process' },
+    { label: 'Portafolio', href: '#showcase' },
+    { label: 'Preguntas', href: '#faq' },
+    { label: 'Contacto', href: '#contact' },
   ] as const;
 
   return (
@@ -41,17 +41,17 @@ export default function Home() {
 
       <main>
         <Hero
-          title="Construimos el futuro digital con Inteligencia Artificial"
+          title="Páginas web y sistemas digitales diseñados para escalar tu negocio."
           subtitle="AletheIA"
-          description="Desarrollo web de alto rendimiento, arquitectura ultra limpia e integración de agentes y modelos de IA a la medida."
+          description="Desarrollamos arquitectura web de alto rendimiento, experiencias de usuario impecables y automatizaciones que convierten visitantes en clientes."
           primaryCta={{
-            label: 'Iniciar proyecto',
+            label: 'Comenzar proyecto',
             href: '#contact',
             variant: 'primary',
           }}
           secondaryCta={{
-            label: 'Learn More',
-            href: '#features',
+            label: 'Ver portafolio',
+            href: '#showcase',
             variant: 'outline',
           }}
           alignment="center"
@@ -59,8 +59,8 @@ export default function Home() {
         />
 
         <Features
-          title="Nuestros Servicios"
-          subtitle="What We Offer"
+          title="Creado para marcas que buscan destacar"
+          subtitle="Características"
           features={features}
           layout="grid"
           columns={3}
@@ -73,16 +73,16 @@ export default function Home() {
         <FAQ />
 
         <CTASection
-          title="¿Listo para construir algo increíble?"
-          description="Colabora con nosotros en tu próximo proyecto. Ya sea una aplicación web personalizada, integración de IA o un sistema de diseño minimalista, estamos aquí para ayudarte."
+          title="¿Listo para llevar tu presencia web al siguiente nivel?"
+          description="Construyamos una plataforma que trabaje para tu empresa todos los días."
           primaryCta={{
-            label: 'Contact Us',
+            label: 'Agendar llamada estratégica',
             href: '#contact',
             variant: 'primary',
           }}
           secondaryCta={{
-            label: 'View Services',
-            href: '#services',
+            label: 'Ver servicios',
+            href: '#features',
             variant: 'outline',
           }}
           background="primary"
@@ -104,8 +104,8 @@ export default function Home() {
       <Modal
         isOpen={isModalOpen}
         onClose={() => setIsModalOpen(false)}
-        title="Start Your Project"
-        description="Tell us about your project and we'll get back to you within 24 hours."
+        title="Comienza tu proyecto"
+        description="Cuéntanos sobre tu proyecto y te contactaremos en menos de 24 horas."
       />
 
       <Chatbot />

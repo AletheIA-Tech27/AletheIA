@@ -15,7 +15,7 @@ const socialIconMap: Record<string, string> = {
 
 export default function Footer({ businessName, contact, socialLinks, navigation, copyright }: FooterProps) {
   const currentYear = new Date().getFullYear();
-  const defaultCopyright = `© ${currentYear} ${businessName}. All rights reserved.`;
+  const defaultCopyright = `© ${currentYear} ${businessName}. Todos los derechos reservados.`;
 
   return (
     <footer className="w-full border-t bg-gray-50 dark:bg-gray-900">
@@ -79,7 +79,7 @@ export default function Footer({ businessName, contact, socialLinks, navigation,
             {navigation && navigation.length > 0 && (
               <div className="space-y-4">
                 <Typography variant="h5" className="text-gray-900 dark:text-gray-100">
-                  Navigation
+                  Navegación
                 </Typography>
                 <nav className="flex flex-col space-y-2">
                   {navigation.map((item) => (
@@ -99,7 +99,7 @@ export default function Footer({ businessName, contact, socialLinks, navigation,
             {socialLinks && socialLinks.length > 0 && (
               <div className="space-y-4">
                 <Typography variant="h5" className="text-gray-900 dark:text-gray-100">
-                  Follow Us
+                  Síguenos
                 </Typography>
                 <div className="flex gap-3">
                   {socialLinks.map((link) => (
@@ -124,10 +124,10 @@ export default function Footer({ businessName, contact, socialLinks, navigation,
             {/* Contact CTA */}
             <div className="space-y-4">
               <Typography variant="h5" className="text-gray-900 dark:text-gray-100">
-                Get in Touch
+                Contáctanos
               </Typography>
               <Typography variant="body" color="muted">
-                Have a question or ready to get started? Reach out to us today.
+                ¿Tienes una pregunta o estás listo para comenzar? Contáctanos hoy.
               </Typography>
             </div>
           </div>

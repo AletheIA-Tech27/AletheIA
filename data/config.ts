@@ -2,8 +2,8 @@ import { BusinessInfo, Service, Testimonial, FAQItem, GalleryItem, Feature } fro
 
 export const businessConfig: BusinessInfo = {
   name: 'AletheIA',
-  tagline: 'Construimos el futuro digital con Inteligencia Artificial',
-  description: 'Agencia de desarrollo web minimalista, arquitectura moderna e integración de modelos de Inteligencia Artificial de alto rendimiento.',
+  tagline: 'Construimos el futuro digital con soluciones avanzadas',
+  description: 'Agencia de desarrollo web minimalista, arquitectura moderna y automatización de procesos para escalar tu negocio.',
   logo: '/images/logo.png',
   contact: {
     email: 'hello@aletheia.com',
@@ -55,8 +55,8 @@ export const services: Service[] = [
   },
   {
     id: 'service-2',
-    title: 'Integración de Modelos de IA',
-    description: 'Chatbots, agentes autónomos y workflows inteligentes.',
+    title: 'Integración de Sistemas Inteligentes',
+    description: 'Automatización de flujos de trabajo y captación de clientes.',
     price: '$149',
     duration: '90 min',
     icon: 'star',
@@ -74,70 +74,75 @@ export const services: Service[] = [
 export const testimonials: Testimonial[] = [
   {
     id: 'testimonial-1',
-    name: 'Jane Doe',
-    role: 'Regular Customer',
-    content: 'This is a placeholder testimonial. Replace with your actual customer testimonials.',
-    avatar: '/images/testimonial-1.jpg',
+    name: 'Ana García',
+    role: 'CEO, TechStart',
+    content: 'AletheIA transformó nuestra presencia digital. Nuestras tasas de conversión subieron un 40% en solo 3 meses.',
+    avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29339?q=80&w=100',
     rating: 5,
   },
   {
     id: 'testimonial-2',
-    name: 'John Smith',
-    role: 'Regular Customer',
-    content: 'Another placeholder testimonial. Replace with your actual customer testimonials.',
-    avatar: '/images/testimonial-2.jpg',
-    rating: 4,
+    name: 'Carlos Mendoza',
+    role: 'Fundador, InnovateCo',
+    content: 'El equipo construyó una plataforma que trabaja 24/7 captando y calificando leads automáticamente.',
+    avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=100',
+    rating: 5,
   },
 ];
 
 export const faqs: FAQItem[] = [
   {
     id: 'faq-1',
-    question: 'What are your business hours?',
-    answer: 'We are open Monday through Friday from 9 AM to 6 PM, and Saturday from 10 AM to 4 PM. We are closed on Sundays.',
+    question: '¿Cuánto tiempo toma desarrollar un proyecto?',
+    answer: 'El tiempo de desarrollo varía según la complejidad. Un sitio web corporativo típico toma 2-4 semanas, mientras que una aplicación web con integración de sistemas inteligentes puede tomar 6-12 semanas. Te proporcionamos un cronograma detallado en la fase de estrategia.',
   },
   {
     id: 'faq-2',
-    question: 'How can I book an appointment?',
-    answer: 'You can book an appointment by calling us at +1 (555) 123-4567 or by using the contact form on our website.',
+    question: '¿Qué tipo de entregables recibo?',
+    answer: 'Recibes el código fuente completo, documentación técnica, credenciales de acceso y un manual de uso. También incluimos configuración de despliegue y pruebas básicas de calidad.',
+  },
+  {
+    id: 'faq-3',
+    question: '¿Ofrecen mantenimiento y soporte después del lanzamiento?',
+    answer: 'Sí, ofrecemos planes de mantenimiento mensual que incluyen actualizaciones de seguridad, monitoreo de rendimiento y soporte técnico. También podemos capacitar a tu equipo para el autogestión.',
   },
 ];
 
 export const gallery: GalleryItem[] = [
   {
     id: 'gallery-1',
-    src: '/images/gallery-1.jpg',
-    alt: 'Gallery image 1',
+    src: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1000',
+    alt: 'Plataforma E-commerce de Alto Rendimiento',
   },
   {
     id: 'gallery-2',
-    src: '/images/gallery-2.jpg',
-    alt: 'Gallery image 2',
+    src: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1000',
+    alt: 'Sistema de Atención y Captación Digital',
   },
   {
     id: 'gallery-3',
-    src: '/images/gallery-3.jpg',
-    alt: 'Gallery image 3',
+    src: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1000',
+    alt: 'Panel de Analítica y Control en Tiempo Real',
   },
 ];
 
 export const features: Feature[] = [
   {
     id: 'feature-1',
-    title: 'Desarrollo Web Next.js',
-    description: 'Sitios ultra rápidos, escalables y optimizados para conversión.',
+    title: 'Velocidad extrema',
+    description: 'Optimización para carga en milisegundos y mejor posicionamiento en motores de búsqueda.',
     icon: 'star',
   },
   {
     id: 'feature-2',
-    title: 'Integración de Modelos de IA',
-    description: 'Chatbots, agentes autónomos y workflows inteligentes.',
+    title: 'Diseño a la medida',
+    description: 'Interfaces limpias, minimalistas y alineadas a la identidad de tu marca.',
     icon: 'star',
   },
   {
     id: 'feature-3',
-    title: 'Diseño Minimalista & UI/UX',
-    description: 'Interfaces geométricas, limpias y orientadas a la experiencia de usuario.',
+    title: 'Automatización integrada',
+    description: 'Flujos de trabajo y captación de clientes trabajando 24/7 sin intervención manual.',
     icon: 'star',
   },
 ];

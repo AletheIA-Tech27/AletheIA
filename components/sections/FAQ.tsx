@@ -15,7 +15,7 @@ const faqItems: FAQItem[] = [
   {
     id: 'faq-1',
     question: '¿Cuánto tiempo toma desarrollar un proyecto?',
-    answer: 'El tiempo de desarrollo varía según la complejidad. Un sitio web corporativo típico toma 2-4 semanas, mientras que una aplicación web con integración de IA puede tomar 6-12 semanas. Te proporcionamos un cronograma detallado en la fase de descubrimiento.',
+    answer: 'El tiempo de desarrollo varía según la complejidad. Un sitio web corporativo típico toma 2-4 semanas, mientras que una aplicación web con integración de sistemas inteligentes puede tomar 6-12 semanas. Te proporcionamos un cronograma detallado en la fase de estrategia.',
   },
   {
     id: 'faq-2',
@@ -46,7 +46,7 @@ export default function FAQ() {
             Preguntas Frecuentes
           </Typography>
           <Typography variant="h2" className="text-3xl font-bold sm:text-4xl">
-            FAQ
+            Preguntas Frecuentes
           </Typography>
         </motion.div>
 

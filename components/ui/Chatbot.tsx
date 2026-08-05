@@ -14,40 +14,60 @@ interface Message {
 
 const welcomeMessage: Message = {
   id: 'welcome',
-  text: '¡Hola! Soy la IA de AletheIA. ¿En qué te puedo ayudar hoy sobre desarrollo web o automatización?',
+  text: '¡Hola! Soy el asistente de AletheIA. ¿En qué te puedo ayudar hoy sobre desarrollo web, diseño o automatización?',
   isUser: false,
 };
 
 const botResponses: Record<string, string> = {
   default:
-    'En AletheIA construimos soluciones de desarrollo web de alto rendimiento con Next.js, diseño minimalista premium e integración de modelos de IA a la medida. ¿Te gustaría saber más sobre alguno de nuestros servicios?',
+    'En AletheIA construimos soluciones de desarrollo web de alto rendimiento con Next.js, diseño minimalista premium y automatización de procesos a la medida. ¿Te gustaría saber más sobre alguno de nuestros servicios?',
   nextjs:
     'Desarrollamos sitios y aplicaciones Next.js ultra rápidos, escalables y optimizados para conversión. Utilizamos arquitectura limpia, ISR y Server Components para el máximo rendimiento.',
   design:
     'Nuestro enfoque de diseño minimalista se centra en interfaces geométricas, limpias y orientadas a la experiencia de usuario. Cada detalle está pensado para maximizar la conversión.',
-  ai:
-    'Integramos modelos de IA personalizados: chatbots, agentes autónomos y workflows inteligentes. Conectamos OpenAI, LangChain y modelos propios para automatizar procesos complejos.',
+  automation:
+    'Integramos sistemas inteligentes: chatbots, agentes autónomos y workflows que automatizan procesos complejos. Conectamos OpenAI, LangChain y modelos propios para automatizar tu negocio.',
   timeline:
-    'Un sitio web corporativo típico toma 2-4 semanas. Aplicaciones con integración de IA suelen tardar 6-12 semanas. Te proporcionamos un cronograma detallado en la fase de descubrimiento.',
+    'Típicamente entregamos una landing page o sitio corporativo de alta calidad en 1 a 3 semanas, según la complejidad y funciones requeridas.',
   contact:
-    '¡Perfecto! Haz clic en "Iniciar proyecto" en cualquier sección de la página y nuestro equipo te contactará para una consulta gratuita.',
+    '¡Perfecto! Haz clic en "Comenzar proyecto" en cualquier sección de la página y nuestro equipo te contactará para una consulta gratuita.',
+  pricing:
+    'Cada proyecto es único, pero nuestros desarrollos web arrancan desde soluciones esenciales hasta plataformas a la medida. ¿Te gustaría agendar una breve llamada para evaluar tu proyecto?',
+  technologies:
+    'Construimos con React, Next.js, TypeScript y Tailwind CSS para garantizar la máxima velocidad de carga, SEO impecable y seguridad.',
+  process:
+    'Definimos la arquitectura, creamos el diseño, programamos el sitio y te acompañamos durante el lanzamiento con soporte continuo.',
+  maintenance:
+    'Nos encargamos del despliegue, optimización de velocidad y mantenimiento técnico para que tú solo te preocupes por tu negocio.',
 };
 
 const getBotResponse = (userMessage: string): string => {
   const msg = userMessage.toLowerCase();
-  if (msg.includes('next') || msg.includes('web') || msg.includes('sitio') || msg.includes('aplicación')) {
+  if (msg.includes('precio') || msg.includes('costo') || msg.includes('cotiza') || msg.includes('presupuesto')) {
+    return botResponses.pricing;
+  }
+  if (msg.includes('tiempo') || msg.includes('plazo') || msg.includes('cuánto') || msg.includes('cuando') || msg.includes('entrega')) {
+    return botResponses.timeline;
+  }
+  if (msg.includes('tecnolog') || msg.includes('stack') || msg.includes('framework') || msg.includes('react') || msg.includes('next')) {
+    return botResponses.technologies;
+  }
+  if (msg.includes('proceso') || msg.includes('trabajo') || msg.includes('pasos') || msg.includes('etapas')) {
+    return botResponses.process;
+  }
+  if (msg.includes('mantenimiento') || msg.includes('hosting') || msg.includes('despliegue') || msg.includes('deploy')) {
+    return botResponses.maintenance;
+  }
+  if (msg.includes('next') || msg.includes('web') || msg.includes('sitio') || msg.includes('aplicación') || msg.includes('landing')) {
     return botResponses.nextjs;
   }
   if (msg.includes('diseño') || msg.includes('ui') || msg.includes('ux') || msg.includes('interfaz')) {
     return botResponses.design;
   }
-  if (msg.includes('ia') || msg.includes('inteligencia') || msg.includes('automatización') || msg.includes('chatbot')) {
-    return botResponses.ai;
+  if (msg.includes('automatización') || msg.includes('automatiza') || msg.includes('chatbot') || msg.includes('sistema inteligente')) {
+    return botResponses.automation;
   }
-  if (msg.includes('tiempo') || msg.includes('plazo') || msg.includes('cuánto')) {
-    return botResponses.timeline;
-  }
-  if (msg.includes('contacto') || msg.includes('contactar') || msg.includes('empezar') || msg.includes('inicio')) {
+  if (msg.includes('contacto') || msg.includes('contactar') || msg.includes('empezar') || msg.includes('inicio') || msg.includes('agendar')) {
     return botResponses.contact;
   }
   return botResponses.default;
@@ -165,7 +185,7 @@ export default function Chatbot() {
                       AletheIA Bot
                     </Typography>
                     <Typography variant="caption" color="muted">
-                      IA en línea
+                      En línea
                     </Typography>
                   </div>
                 </div>

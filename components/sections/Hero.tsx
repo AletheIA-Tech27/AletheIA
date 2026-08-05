@@ -40,6 +40,15 @@ export default function Hero({
       <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-orange-500/20 rounded-full blur-3xl" />
       <div className="absolute bottom-1/4 right-1/4 w-[400px] h-[400px] bg-amber-500/15 rounded-full blur-3xl" />
 
+      {/* Large SVG logo watermark */}
+      <div className="absolute inset-0 flex items-center justify-center opacity-5 drop-shadow-[0_0_50px_rgba(249,115,22,0.25)]">
+        <svg width="400" height="400" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M20 6L32 30H24M20 6L8 30H16" stroke="#F97316" strokeWidth="1.5" strokeLinecap="round" />
+          <path d="M20 16L24 22L20 28L16 22L20 16Z" fill="#FB923C" fillOpacity="0.9" />
+          <circle cx="20" cy="22" r="1.5" fill="#FFFFFF" />
+        </svg>
+      </div>
+
       {backgroundVideo && (
         <video
           className="absolute inset-0 h-full w-full object-cover"

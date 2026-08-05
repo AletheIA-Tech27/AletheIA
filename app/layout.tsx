@@ -13,20 +13,20 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "AletheIA | Desarrollo Web & Inteligencia Artificial",
+  title: "AletheIA | Desarrollo Web & Automatización",
   description:
-    "Agencia de desarrollo web minimalista, arquitectura moderna e integración de modelos de Inteligencia Artificial de alto rendimiento.",
+    "Agencia de desarrollo web minimalista, arquitectura moderna y automatización de procesos para escalar tu negocio.",
   keywords: [
     "desarrollo web",
-    "inteligencia artificial",
+    "automatización",
     "Next.js",
     "diseño minimalista",
     "AletheIA",
   ],
   openGraph: {
-    title: "AletheIA | Desarrollo Web & Inteligencia Artificial",
+    title: "AletheIA | Desarrollo Web & Automatización",
     description:
-      "Agencia de desarrollo web minimalista, arquitectura moderna e integración de modelos de Inteligencia Artificial de alto rendimiento.",
+      "Agencia de desarrollo web minimalista, arquitectura moderna y automatización de procesos para escalar tu negocio.",
     url: "https://aletheia-starter.com",
     siteName: "AletheIA",
     images: [
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
         url: "/images/og-image.png",
         width: 1200,
         height: 630,
-        alt: "AletheIA - Desarrollo Web & Inteligencia Artificial",
+        alt: "AletheIA - Desarrollo Web & Automatización",
       },
     ],
   },
@@ -43,9 +43,12 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
-      lang="en"
+      lang="es"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
+      <head>
+        <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+      </head>
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
   );
