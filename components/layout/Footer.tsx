@@ -24,13 +24,20 @@ export default function Footer({ businessName, contact, socialLinks, navigation,
           <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
             {/* Business Info */}
             <div className="space-y-4">
-              <div className="flex items-center gap-2">
-                <svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <div className="flex items-center gap-2 group">
+                <svg
+                  width="32"
+                  height="32"
+                  viewBox="0 0 40 40"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  className="w-8 h-8 transition-transform duration-300 group-hover:scale-105"
+                >
                   <path d="M20 6L32 30H24M20 6L8 30H16" stroke="#F97316" strokeWidth="1.5" strokeLinecap="round" />
                   <path d="M20 16L24 22L20 28L16 22L20 16Z" fill="#FB923C" fillOpacity="0.9" />
                   <circle cx="20" cy="22" r="1.5" fill="#FFFFFF" />
                 </svg>
-                <Typography variant="h4" className="text-gray-900 dark:text-gray-100">
+                <Typography variant="h4" className="text-white font-semibold dark:text-gray-100">
                   Alethe<span className="text-orange-500">IA</span>
                 </Typography>
               </div>

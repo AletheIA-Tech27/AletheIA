@@ -13,17 +13,20 @@ export default function Header({ businessName, logo, navigation, contactInfo }: 
       <Container maxWidth="7xl">
         <div className="flex h-16 items-center justify-between">
           {/* Logo / Business Name */}
-          <div className="flex items-center gap-3">
-            {logo ? (
-              <img src={logo} alt={businessName} className="h-8 w-auto" />
-            ) : (
-              <svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M20 6L32 30H24M20 6L8 30H16" stroke="#F97316" strokeWidth="1.5" strokeLinecap="round" />
-                <path d="M20 16L24 22L20 28L16 22L20 16Z" fill="#FB923C" fillOpacity="0.9" />
-                <circle cx="20" cy="22" r="1.5" fill="#FFFFFF" />
-              </svg>
-            )}
-            <span className="text-xl font-bold text-gray-900 dark:text-gray-100">
+          <div className="flex items-center gap-3 group">
+            <svg
+              width="32"
+              height="32"
+              viewBox="0 0 40 40"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              className="w-8 h-8 transition-transform duration-300 group-hover:scale-105"
+            >
+              <path d="M20 6L32 30H24M20 6L8 30H16" stroke="#F97316" strokeWidth="1.5" strokeLinecap="round" />
+              <path d="M20 16L24 22L20 28L16 22L20 16Z" fill="#FB923C" fillOpacity="0.9" />
+              <circle cx="20" cy="22" r="1.5" fill="#FFFFFF" />
+            </svg>
+            <span className="text-white font-semibold text-xl tracking-tight dark:text-gray-100">
               Alethe<span className="text-orange-500">IA</span>
             </span>
           </div>
