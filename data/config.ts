@@ -1,12 +1,12 @@
 import { BusinessInfo, Service, Testimonial, FAQItem, GalleryItem, Feature } from '@/types/business';
 
 export const businessConfig: BusinessInfo = {
-  name: 'AletheIA Starter',
-  tagline: 'Your Business Name Here',
-  description: 'A placeholder description for your business. Replace this with your actual business information.',
+  name: 'AletheIA',
+  tagline: 'Construimos el futuro digital con Inteligencia Artificial',
+  description: 'Agencia de desarrollo web minimalista, arquitectura moderna e integración de modelos de Inteligencia Artificial de alto rendimiento.',
   logo: '/images/logo.png',
   contact: {
-    email: 'hello@aletheia-starter.com',
+    email: 'hello@aletheia.com',
     phone: '+1 (555) 123-4567',
     address: {
       street: '123 Business Street',
@@ -19,17 +19,17 @@ export const businessConfig: BusinessInfo = {
   social: [
     {
       platform: 'facebook',
-      url: 'https://facebook.com/aletheia-starter',
+      url: 'https://facebook.com/aletheia',
       icon: 'facebook',
     },
     {
       platform: 'instagram',
-      url: 'https://instagram.com/aletheia-starter',
+      url: 'https://instagram.com/aletheia',
       icon: 'instagram',
     },
     {
       platform: 'twitter',
-      url: 'https://twitter.com/aletheia-starter',
+      url: 'https://twitter.com/aletheia',
       icon: 'twitter',
     },
   ],
@@ -47,27 +47,27 @@ export const businessConfig: BusinessInfo = {
 export const services: Service[] = [
   {
     id: 'service-1',
-    title: 'Service One',
-    description: 'A brief description of service one.',
+    title: 'Desarrollo Web Next.js',
+    description: 'Sitios ultra rápidos, escalables y optimizados para conversión.',
     price: '$99',
     duration: '60 min',
-    icon: 'service-one',
+    icon: 'star',
   },
   {
     id: 'service-2',
-    title: 'Service Two',
-    description: 'A brief description of service two.',
+    title: 'Integración de Modelos de IA',
+    description: 'Chatbots, agentes autónomos y workflows inteligentes.',
     price: '$149',
     duration: '90 min',
-    icon: 'service-two',
+    icon: 'star',
   },
   {
     id: 'service-3',
-    title: 'Service Three',
-    description: 'A brief description of service three.',
+    title: 'Diseño Minimalista & UI/UX',
+    description: 'Interfaces geométricas, limpias y orientadas a la experiencia de usuario.',
     price: '$199',
     duration: '120 min',
-    icon: 'service-three',
+    icon: 'star',
   },
 ];
 
@@ -124,21 +124,21 @@ export const gallery: GalleryItem[] = [
 export const features: Feature[] = [
   {
     id: 'feature-1',
-    title: 'Feature One',
-    description: 'A brief description of feature one.',
-    icon: 'feature-one',
+    title: 'Desarrollo Web Next.js',
+    description: 'Sitios ultra rápidos, escalables y optimizados para conversión.',
+    icon: 'star',
   },
   {
     id: 'feature-2',
-    title: 'Feature Two',
-    description: 'A brief description of feature two.',
-    icon: 'feature-two',
+    title: 'Integración de Modelos de IA',
+    description: 'Chatbots, agentes autónomos y workflows inteligentes.',
+    icon: 'star',
   },
   {
     id: 'feature-3',
-    title: 'Feature Three',
-    description: 'A brief description of feature three.',
-    icon: 'feature-three',
+    title: 'Diseño Minimalista & UI/UX',
+    description: 'Interfaces geométricas, limpias y orientadas a la experiencia de usuario.',
+    icon: 'star',
   },
 ];
 

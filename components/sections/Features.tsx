@@ -1,5 +1,6 @@
 import { FeaturesProps } from '@/types/components';
 import { cn } from '@/lib/utils';
+import { motion, Variants } from 'framer-motion';
 import Container from '@/components/layout/Container';
 import Typography from '@/components/ui/Typography';
 import Card from '@/components/ui/Card';
@@ -9,6 +10,19 @@ const featureIcons: Record<string, string> = {
   'feature-1': 'star',
   'feature-2': 'star',
   'feature-3': 'star',
+};
+
+const cardVariants: Variants = {
+  hidden: { opacity: 0, y: 30 },
+  visible: (i: number) => ({
+    opacity: 1,
+    y: 0,
+    transition: {
+      duration: 0.6,
+      ease: [0.25, 0.1, 0.25, 1],
+      delay: i * 0.15,
+    },
+  }),
 };
 
 export default function Features({
@@ -25,9 +39,15 @@ export default function Features({
   };
 
   return (
-    <section className="w-full bg-white dark:bg-gray-950 py-16 md:py-24">
+    <section className="w-full bg-gray-50 dark:bg-gray-950 py-16 md:py-24">
       <Container maxWidth="7xl">
-        <div className="flex flex-col items-center gap-4 text-center mb-12">
+        <motion.div
+          className="flex flex-col items-center gap-4 text-center mb-12"
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6, ease: [0.25, 0.1, 0.25, 1] }}
+        >
           {subtitle && (
             <Typography variant="overline" color="muted" className="tracking-wider">
               {subtitle}
@@ -36,7 +56,7 @@ export default function Features({
           <Typography variant="h2" className="text-3xl font-bold sm:text-4xl">
             {title}
           </Typography>
-        </div>
+        </motion.div>
 
         <div
           className={cn(
@@ -45,23 +65,31 @@ export default function Features({
             layout === 'list' && 'md:grid-cols-1',
           )}
         >
-          {features.map((feature) => (
-            <Card
+          {features.map((feature, index) => (
+            <motion.div
               key={feature.id}
-              title={feature.title}
-              className="border border-gray-200 dark:border-gray-800 bg-gray-50 dark:bg-gray-900 transition-shadow hover:shadow-md"
+              custom={index}
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true }}
+              variants={cardVariants}
             >
-              <div className="flex flex-col items-center gap-3 text-center">
-                {feature.icon && (
-                  <div className="flex h-12 w-12 items-center justify-center rounded-full bg-blue-100 text-blue-600 dark:bg-blue-900/30 dark:text-blue-400">
-                    <Icon name={featureIcons[feature.id] || feature.icon} size="lg" />
-                  </div>
-                )}
-                <Typography variant="body" color="muted" className="mt-2">
-                  {feature.description}
-                </Typography>
-              </div>
-            </Card>
+              <Card
+                title={feature.title}
+                className="group relative border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 transition-all duration-300 hover:shadow-xl hover:-translate-y-1"
+              >
+                <div className="flex flex-col items-center gap-3 text-center">
+                  {feature.icon && (
+                    <div className="flex h-12 w-12 items-center justify-center rounded-full bg-blue-100 text-blue-600 dark:bg-blue-900/30 dark:text-blue-400 transition-colors group-hover:bg-blue-200 dark:group-hover:bg-blue-900/50">
+                      <Icon name={featureIcons[feature.id] || feature.icon} size="lg" />
+                    </div>
+                  )}
+                  <Typography variant="body" color="muted" className="mt-2">
+                    {feature.description}
+                  </Typography>
+                </div>
+              </Card>
+            </motion.div>
           ))}
         </div>
       </Container>

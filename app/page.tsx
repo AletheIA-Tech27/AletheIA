@@ -34,9 +34,9 @@ export default function Home() {
 
       <main>
         <Hero
-          title="AletheIA Starter"
-          subtitle="Agnostic Web Starter Kit"
-          description="A modern, business-agnostic starter template built with Next.js, TypeScript, and Tailwind CSS. Perfect for rapid prototyping and production-ready web applications."
+          title="Construimos el futuro digital con Inteligencia Artificial"
+          subtitle="AletheIA"
+          description="Desarrollo web de alto rendimiento, arquitectura ultra limpia e integración de agentes y modelos de IA a la medida."
           primaryCta={{
             label: 'Iniciar proyecto',
             href: '#contact',
@@ -52,16 +52,16 @@ export default function Home() {
         />
 
         <Features
-          title="What We Offer"
-          subtitle="Our Services"
+          title="Nuestros Servicios"
+          subtitle="What We Offer"
           features={features}
           layout="grid"
           columns={3}
         />
 
         <CTASection
-          title="Ready to Build Something Amazing?"
-          description="Let's collaborate on your next project. Whether you need a custom web application, AI integration, or a minimalist design system, we're here to help."
+          title="¿Listo para construir algo increíble?"
+          description="Colabora con nosotros en tu próximo proyecto. Ya sea una aplicación web personalizada, integración de IA o un sistema de diseño minimalista, estamos aquí para ayudarte."
           primaryCta={{
             label: 'Contact Us',
             href: '#contact',

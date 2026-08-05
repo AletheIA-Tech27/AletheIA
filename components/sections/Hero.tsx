@@ -1,5 +1,6 @@
 import { HeroProps } from '@/types/components';
 import { cn } from '@/lib/utils';
+import { motion } from 'framer-motion';
 import Container from '@/components/layout/Container';
 import Typography from '@/components/ui/Typography';
 import Button from '@/components/ui/Button';
@@ -30,10 +31,15 @@ export default function Hero({
   return (
     <section
       className={cn(
-        'relative flex items-center justify-center overflow-hidden bg-gray-50 dark:bg-gray-950',
+        'relative flex items-center justify-center overflow-hidden',
         alignmentClasses[alignment],
       )}
     >
+      {/* Dark mesh gradient background */}
+      <div className="absolute inset-0 bg-gradient-to-br from-blue-950 via-blue-900 to-indigo-950" />
+      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-blue-500/20 rounded-full blur-3xl" />
+      <div className="absolute bottom-1/4 right-1/4 w-[400px] h-[400px] bg-indigo-500/15 rounded-full blur-3xl" />
+
       {backgroundVideo && (
         <video
           className="absolute inset-0 h-full w-full object-cover"
@@ -57,7 +63,7 @@ export default function Hero({
       )}
 
       <Container maxWidth="7xl" className="relative z-10 py-20 md:py-32">
-        <div
+        <motion.div
           className={cn(
             'mx-auto flex flex-col gap-6',
             contentAlignment[alignment],
@@ -65,41 +71,51 @@ export default function Hero({
             alignment === 'left' && 'max-w-2xl',
             alignment === 'right' && 'max-w-2xl ml-auto',
           )}
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, ease: 'easeOut' }}
         >
           {subtitle && (
-            <Typography variant="overline" color="muted" className="tracking-wider">
+            <Typography variant="overline" color="muted" className="tracking-wider text-blue-300">
               {subtitle}
             </Typography>
           )}
-          <Typography variant="h1" className="text-4xl font-extrabold tracking-tight sm:text-5xl">
+          <Typography
+            variant="h1"
+            className="text-4xl font-extrabold tracking-tight sm:text-5xl bg-clip-text text-transparent bg-gradient-to-b from-white to-blue-300"
+          >
             {title}
           </Typography>
           {description && (
-            <Typography variant="body" color="muted" className="max-w-2xl">
+            <Typography variant="body" color="muted" className="max-w-2xl text-gray-300">
               {description}
             </Typography>
           )}
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
             {primaryCta && (
-              <Button
-                variant={primaryCta.variant || 'primary'}
-                size="lg"
-                onClick={onPrimaryCtaClick || (() => window.open(primaryCta.href, '_blank', 'noopener,noreferrer'))}
-              >
-                {primaryCta.label}
-              </Button>
+              <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.98 }}>
+                <Button
+                  variant={primaryCta.variant || 'primary'}
+                  size="lg"
+                  onClick={onPrimaryCtaClick || (() => window.open(primaryCta.href, '_blank', 'noopener,noreferrer'))}
+                >
+                  {primaryCta.label}
+                </Button>
+              </motion.div>
             )}
             {secondaryCta && (
-              <Button
-                variant={secondaryCta.variant || 'outline'}
-                size="lg"
-                onClick={() => window.open(secondaryCta.href, '_blank', 'noopener,noreferrer')}
-              >
-                {secondaryCta.label}
-              </Button>
+              <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.98 }}>
+                <Button
+                  variant={secondaryCta.variant || 'outline'}
+                  size="lg"
+                  onClick={() => window.open(secondaryCta.href, '_blank', 'noopener,noreferrer')}
+                >
+                  {secondaryCta.label}
+                </Button>
+              </motion.div>
             )}
           </div>
-        </div>
+        </motion.div>
       </Container>
     </section>
   );
