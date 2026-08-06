@@ -81,6 +81,11 @@ const plans: Plan[] = [
   },
 ];
 
+const buildGmailUrl = (planName: string) => {
+  const subject = encodeURIComponent(`Cotización ${planName}`);
+  return `https://mail.google.com/mail/?view=cm&fs=1&to=leoac0406@gmail.com&su=${subject}`;
+};
+
 const handlePlanClick = (planName: string) => {
   // Store plan name in sessionStorage as fallback for timing issues
   sessionStorage.setItem('selectedPlan', planName);
@@ -171,7 +176,9 @@ export default function Plans() {
                   </motion.button>
                   <div className="mt-3">
                     <a
-                      href={plan.mailto}
+                      href={buildGmailUrl(plan.name)}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="text-sm text-gray-400 hover:text-orange-400 underline"
                     >
                       o escribir por email directamente
