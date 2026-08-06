@@ -12,6 +12,7 @@ import Comparison from '@/components/sections/Comparison';
 import Plans from '@/components/sections/Plans';
 import FAQ from '@/components/sections/FAQ';
 import CTASection from '@/components/sections/CTASection';
+import Contact from '@/components/sections/Contact';
 import Modal from '@/components/ui/Modal';
 import Chatbot from '@/components/ui/Chatbot';
 
@@ -95,6 +96,8 @@ export default function Home() {
           background="primary"
           onPrimaryCtaClick={() => setIsModalOpen(true)}
         />
+
+        <Contact />
       </main>
 
       <Footer

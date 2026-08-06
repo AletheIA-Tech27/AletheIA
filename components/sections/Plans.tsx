@@ -81,6 +81,22 @@ const plans: Plan[] = [
   },
 ];
 
+const handlePlanClick = (planName: string) => {
+  // Store plan name in sessionStorage as fallback for timing issues
+  sessionStorage.setItem('selectedPlan', planName);
+  // Dispatch custom event to pre-fill the contact form
+  window.dispatchEvent(
+    new CustomEvent('planSelected', {
+      detail: { plan: planName },
+    }),
+  );
+  // Smooth scroll to contact section
+  const target = document.getElementById('contact');
+  if (target) {
+    target.scrollIntoView({ behavior: 'smooth' });
+  }
+};
+
 export default function Plans() {
   return (
     <section className="w-full bg-gray-950 py-16 md:py-24">
@@ -143,15 +159,24 @@ export default function Plans() {
                   ))}
                 </div>
                 <div className="text-center">
-                  <motion.a
-                    href={plan.mailto}
+                  <motion.button
+                    type="button"
+                    onClick={() => handlePlanClick(plan.name)}
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.98 }}
                     className="inline-flex items-center justify-center gap-2 rounded-md bg-orange-500 px-6 py-3 text-lg font-medium text-[#0a0a0a] shadow-lg shadow-orange-500/20 transition-colors hover:bg-orange-400"
                   >
                     <Icon name="mail" size="sm" />
-                    Cotizar este Plan por Email
-                  </motion.a>
+                    Cotizar este Plan
+                  </motion.button>
+                  <div className="mt-3">
+                    <a
+                      href={plan.mailto}
+                      className="text-sm text-gray-400 hover:text-orange-400 underline"
+                    >
+                      o escribir por email directamente
+                    </a>
+                  </div>
                 </div>
               </div>
             </motion.div>
