@@ -45,26 +45,15 @@ export default function Header({ businessName, logo, navigation, contactInfo }: 
           </nav>
 
           {/* Contact Info (Desktop) */}
-          {contactInfo && (contactInfo.phone || contactInfo.email) && (
+          {contactInfo && contactInfo.email && (
             <div className="hidden md:flex items-center gap-4">
-              {contactInfo.phone && (
-                <a
-                  href={`tel:${contactInfo.phone}`}
-                  className="flex items-center gap-1 text-sm text-gray-700 hover:text-orange-600 dark:text-gray-300 dark:hover:text-orange-400"
-                >
-                  <Icon name="phone" size="sm" />
-                  {contactInfo.phone}
-                </a>
-              )}
-              {contactInfo.email && (
-                <a
-                  href={`mailto:${contactInfo.email}`}
-                  className="flex items-center gap-1 text-sm text-gray-700 hover:text-orange-600 dark:text-gray-300 dark:hover:text-orange-400"
-                >
-                  <Icon name="mail" size="sm" />
-                  {contactInfo.email}
-                </a>
-              )}
+              <a
+                href={`mailto:${contactInfo.email}`}
+                className="flex items-center gap-1 text-sm text-gray-700 hover:text-orange-600 dark:text-gray-300 dark:hover:text-orange-400"
+              >
+                <Icon name="mail" size="sm" />
+                {contactInfo.email}
+              </a>
             </div>
           )}
 
@@ -94,26 +83,15 @@ export default function Header({ businessName, logo, navigation, contactInfo }: 
                 </a>
               ))}
             </nav>
-            {contactInfo && (contactInfo.phone || contactInfo.email) && (
+            {contactInfo && contactInfo.email && (
               <div className="flex flex-col gap-2 border-t px-4 py-4">
-                {contactInfo.phone && (
-                  <a
-                    href={`tel:${contactInfo.phone}`}
-                    className="flex items-center gap-2 text-sm text-gray-700 hover:text-orange-600 dark:text-gray-300 dark:hover:text-orange-400"
-                  >
-                    <Icon name="phone" size="sm" />
-                    {contactInfo.phone}
-                  </a>
-                )}
-                {contactInfo.email && (
-                  <a
-                    href={`mailto:${contactInfo.email}`}
-                    className="flex items-center gap-2 text-sm text-gray-700 hover:text-orange-600 dark:text-gray-300 dark:hover:text-orange-400"
-                  >
-                    <Icon name="mail" size="sm" />
-                    {contactInfo.email}
-                  </a>
-                )}
+                <a
+                  href={`mailto:${contactInfo.email}`}
+                  className="flex items-center gap-2 text-sm text-gray-700 hover:text-orange-600 dark:text-gray-300 dark:hover:text-orange-400"
+                >
+                  <Icon name="mail" size="sm" />
+                  {contactInfo.email}
+                </a>
               </div>
             )}
           </div>

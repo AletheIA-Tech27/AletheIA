@@ -6,14 +6,14 @@ export const businessConfig: BusinessInfo = {
   description: 'Agencia de desarrollo web minimalista, arquitectura moderna y automatización de procesos para escalar tu negocio.',
   logo: '/images/logo.png',
   contact: {
-    email: 'hello@aletheia.com',
-    phone: '+1 (555) 123-4567',
+    email: 'leoac0406@gmail.com',
+    phone: '',
     address: {
-      street: '123 Business Street',
-      city: 'Business City',
-      state: 'CA',
-      zip: '90210',
-      country: 'USA',
+      street: '',
+      city: 'Estado de México',
+      state: 'México',
+      zip: '',
+      country: 'México',
     },
   },
   social: [

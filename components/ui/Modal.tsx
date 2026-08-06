@@ -20,11 +20,11 @@ type FormStatus = 'idle' | 'submitting' | 'success' | 'error';
 export default function Modal({
   isOpen,
   onClose,
-  title = 'Contact Us',
+  title = 'Contáctanos',
   description,
-  formEndpoint = 'https://formspree.io/f/xbjnqyvo',
+  formEndpoint = 'https://formspree.io/f/myegzewg',
 }: ModalProps) {
-  const [formData, setFormData] = useState({ name: '', email: '', message: '' });
+  const [formData, setFormData] = useState({ name: '', email: '', phone: '', message: '' });
   const [status, setStatus] = useState<FormStatus>('idle');
   const [errorMessage, setErrorMessage] = useState('');
 
@@ -54,19 +54,33 @@ export default function Modal({
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
+          'Accept': 'application/json',
         },
-        body: JSON.stringify(formData),
+        body: JSON.stringify({
+          name: formData.name,
+          email: formData.email,
+          phone: formData.phone || '',
+          message: formData.message,
+        }),
       });
+
+      const data = await response.json();
 
       if (response.ok) {
         setStatus('success');
-        setFormData({ name: '', email: '', message: '' });
+        setFormData({ name: '', email: '', phone: '', message: '' });
       } else {
-        throw new Error('Failed to send message');
+        console.error('Formspree Error Response:', data);
+        setStatus('error');
+        setErrorMessage(
+          (data && (data.error || data.message)) ||
+            'Hubo un error al enviar, por favor intenta de nuevo.',
+        );
       }
     } catch (err) {
+      console.error('Fetch Catch Error:', err);
       setStatus('error');
-      setErrorMessage('Hubo un error al enviar el mensaje. Por favor, inténtalo de nuevo.');
+      setErrorMessage('Hubo un error al enviar, por favor intenta de nuevo.');
     }
   };
 
@@ -112,7 +126,7 @@ export default function Modal({
                   ¡Mensaje enviado con éxito!
                 </Typography>
                 <Typography variant="body" color="muted">
-                  Gracias por contactarnos. Nos pondremos en contacto contigo pronto.
+                  Te contactaremos muy pronto.
                 </Typography>
               </motion.div>
             ) : status === 'error' ? (
@@ -153,7 +167,7 @@ export default function Modal({
                 <form onSubmit={handleSubmit} className="space-y-4">
                   <div>
                     <label className="block text-sm font-medium text-gray-700 dark:text-gray-300">
-                      Name
+                      Nombre
                     </label>
                     <input
                       type="text"
@@ -181,7 +195,20 @@ export default function Modal({
                   </div>
                   <div>
                     <label className="block text-sm font-medium text-gray-700 dark:text-gray-300">
-                      Message
+                      Teléfono
+                    </label>
+                    <input
+                      type="tel"
+                      name="phone"
+                      value={formData.phone}
+                      onChange={handleChange}
+                      disabled={status === 'submitting'}
+                      className="mt-1 block w-full rounded-md border border-gray-300 px-3 py-2 text-sm focus:border-orange-500 focus:outline-none focus:ring-1 focus:ring-orange-500 dark:border-gray-600 dark:bg-gray-800 dark:text-gray-100"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-sm font-medium text-gray-700 dark:text-gray-300">
+                      Mensaje
                     </label>
                     <textarea
                       name="message"
@@ -200,7 +227,7 @@ export default function Modal({
                     disabled={status === 'submitting'}
                     className="w-full"
                   >
-                    {status === 'submitting' ? 'Enviando...' : 'Send Message'}
+                    {status === 'submitting' ? 'Enviando...' : 'Enviar Mensaje'}
                   </Button>
                 </form>
               </motion.div>

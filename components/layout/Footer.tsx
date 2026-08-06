@@ -54,17 +54,6 @@ export default function Footer({ businessName, contact, socialLinks, navigation,
                       </a>
                     </div>
                   )}
-                  {contact.phone && (
-                    <div className="flex items-center gap-2">
-                      <Icon name="phone" size="sm" className="text-orange-500" />
-                      <a
-                        href={`tel:${contact.phone}`}
-                        className="hover:text-orange-600 dark:hover:text-orange-400"
-                      >
-                        {contact.phone}
-                      </a>
-                    </div>
-                  )}
                   {contact.address && (
                     <div className="flex items-start gap-2">
                       <Icon name="map-pin" size="sm" className="mt-0.5 text-orange-500" />
@@ -127,7 +116,14 @@ export default function Footer({ businessName, contact, socialLinks, navigation,
                 Contáctanos
               </Typography>
               <Typography variant="body" color="muted">
-                ¿Tienes una pregunta o estás listo para comenzar? Contáctanos hoy.
+                ¿Tienes una pregunta o estás listo para comenzar? Escríbenos a{' '}
+                <a
+                  href="mailto:leoac0406@gmail.com"
+                  className="text-orange-600 dark:text-orange-400 hover:underline"
+                >
+                  leoac0406@gmail.com
+                </a>
+                .
               </Typography>
             </div>
           </div>
