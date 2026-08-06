@@ -8,10 +8,10 @@ import Hero from '@/components/sections/Hero';
 import Features from '@/components/sections/Features';
 import Process from '@/components/sections/Process';
 import Showcase from '@/components/sections/Showcase';
+import Comparison from '@/components/sections/Comparison';
+import Plans from '@/components/sections/Plans';
 import FAQ from '@/components/sections/FAQ';
 import CTASection from '@/components/sections/CTASection';
-import Estimator from '@/components/sections/Estimator';
-import Comparison from '@/components/sections/Comparison';
 import Modal from '@/components/ui/Modal';
 import Chatbot from '@/components/ui/Chatbot';
 
@@ -26,7 +26,7 @@ export default function Home() {
     { label: 'Proceso', href: '#process' },
     { label: 'Portafolio', href: '#showcase' },
     { label: 'Comparativa', href: '#comparison' },
-    { label: 'Cotizador', href: '#estimator' },
+    { label: 'Planes', href: '#plans' },
     { label: 'Preguntas', href: '#faq' },
     { label: 'Contacto', href: '#contact' },
   ] as const;
@@ -38,7 +38,6 @@ export default function Home() {
         logo={business.logo}
         navigation={[...navigation]}
         contactInfo={{
-          phone: business.contact.phone,
           email: business.contact.email,
         }}
       />
@@ -76,7 +75,7 @@ export default function Home() {
 
         <Comparison />
 
-        <Estimator />
+        <Plans />
 
         <FAQ />
 
@@ -102,8 +101,7 @@ export default function Home() {
         businessName={business.name}
         contact={{
           email: business.contact.email,
-          phone: business.contact.phone,
-          address: `${business.contact.address.street}, ${business.contact.address.city}, ${business.contact.address.state} ${business.contact.address.zip}`,
+          address: 'Estado de México, México',
         }}
         socialLinks={business.social}
         navigation={[...navigation]}
