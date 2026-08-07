@@ -21,15 +21,15 @@ export default function Home() {
   const [isModalOpen, setIsModalOpen] = useState(false);
 
   const navigation = [
-    { label: 'Inicio', href: '#home' },
-    { label: 'Servicios', href: '#services' },
-    { label: 'Características', href: '#features' },
-    { label: 'Proceso', href: '#process' },
-    { label: 'Portafolio', href: '#showcase' },
-    { label: 'Comparativa', href: '#comparison' },
-    { label: 'Planes', href: '#plans' },
-    { label: 'Preguntas', href: '#faq' },
-    { label: 'Contacto', href: '#contact' },
+    { label: 'Inicio', href: '#inicio' },
+    { label: 'Servicios', href: '#servicios' },
+    { label: 'Características', href: '#caracteristicas' },
+    { label: 'Proceso', href: '#proceso' },
+    { label: 'Portafolio', href: '#portafolio' },
+    { label: 'Comparativa', href: '#comparativa' },
+    { label: 'Planes', href: '#planes' },
+    { label: 'Preguntas', href: '#preguntas' },
+    { label: 'Contacto', href: '#contacto' },
   ] as const;
 
   return (
@@ -50,12 +50,12 @@ export default function Home() {
           description="Desarrollamos arquitectura web de alto rendimiento, experiencias de usuario impecables y automatizaciones que convierten visitantes en clientes."
           primaryCta={{
             label: 'Comenzar proyecto',
-            href: '#contact',
+            href: '#contacto',
             variant: 'primary',
           }}
           secondaryCta={{
             label: 'Ver portafolio',
-            href: '#showcase',
+            href: '#portafolio',
             variant: 'outline',
           }}
           alignment="center"
@@ -85,12 +85,12 @@ export default function Home() {
           description="Construyamos una plataforma que trabaje para tu empresa todos los días."
           primaryCta={{
             label: 'Agendar llamada estratégica',
-            href: '#contact',
+            href: '#contacto',
             variant: 'primary',
           }}
           secondaryCta={{
             label: 'Ver servicios',
-            href: '#features',
+            href: '#caracteristicas',
             variant: 'outline',
           }}
           background="primary"

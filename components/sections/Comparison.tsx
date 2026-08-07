@@ -59,7 +59,7 @@ const comparisonFeatures: ComparisonFeature[] = [
 
 export default function Comparison() {
   return (
-    <section className="w-full bg-gray-50 dark:bg-gray-950 py-16 md:py-24">
+    <section id="comparativa" className="w-full bg-gray-50 dark:bg-gray-950 py-16 md:py-24">
       <Container maxWidth="7xl">
         <motion.div
           className="flex flex-col items-center gap-4 text-center mb-12"

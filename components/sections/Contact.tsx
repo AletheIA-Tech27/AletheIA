@@ -105,7 +105,7 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="w-full bg-gray-950 py-16 md:py-24">
+    <section id="contacto" className="w-full bg-gray-950 py-16 md:py-24">
       <Container maxWidth="7xl">
         <motion.div
           className="flex flex-col items-center gap-4 text-center mb-12"

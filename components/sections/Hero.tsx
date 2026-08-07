@@ -29,7 +29,7 @@ export default function Hero({
   };
 
   const handleSecondaryCtaClick = () => {
-    const target = document.getElementById('showcase');
+    const target = document.getElementById('portafolio');
     if (target) {
       target.scrollIntoView({ behavior: 'smooth' });
     }
@@ -37,6 +37,7 @@ export default function Hero({
 
   return (
     <section
+      id="inicio"
       className={cn(
         'relative flex items-center justify-center overflow-hidden',
         alignmentClasses[alignment],

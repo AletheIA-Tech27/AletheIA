@@ -39,7 +39,7 @@ export default function Features({
   };
 
   return (
-    <section className="w-full bg-gray-50 dark:bg-gray-950 py-16 md:py-24">
+    <section id="servicios" className="w-full bg-gray-50 dark:bg-gray-950 py-16 md:py-24">
       <Container maxWidth="7xl">
         <motion.div
           className="flex flex-col items-center gap-4 text-center mb-12"

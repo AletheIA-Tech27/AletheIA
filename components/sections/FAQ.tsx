@@ -33,7 +33,7 @@ export default function FAQ() {
   const [openId, setOpenId] = useState<string | null>(null);
 
   return (
-    <section className="w-full bg-white dark:bg-gray-950 py-16 md:py-24">
+    <section id="preguntas" className="w-full bg-white dark:bg-gray-950 py-16 md:py-24">
       <Container maxWidth="7xl">
         <motion.div
           className="flex flex-col items-center gap-4 text-center mb-16"

@@ -16,39 +16,43 @@ interface ShowcaseProject {
 const showcaseProjects: ShowcaseProject[] = [
   {
     id: 'project-1',
-    title: 'Plataforma E-commerce de Alto Rendimiento',
-    description: 'Una plataforma de e-commerce con recomendaciones personalizadas impulsadas por sistemas inteligentes.',
-    technologies: ['Next.js', 'OpenAI', 'Tailwind'],
+    title: 'Sitio Web Corporativo y Captación',
+    description:
+      'Diseño y desarrollo web responsivo con catálogo de servicios, testimonios y formulario de cotización instantánea para firmas profesionales.',
+    technologies: ['Next.js', 'Tailwind CSS', 'Formspree'],
     image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1000',
   },
   {
     id: 'project-2',
-    title: 'Sistema de Atención y Captación Digital',
-    description: 'Un agente conversacional que maneja el 80% de las consultas de clientes sin intervención manual.',
-    technologies: ['React', 'OpenAI', 'LangChain'],
+    title: 'Landing Page de Alta Conversión',
+    description:
+      'Página de aterrizaje optimizada para campañas publicitarias, enfocada en velocidad de carga y llamadas a la acción directas a WhatsApp.',
+    technologies: ['React', 'Tailwind CSS', 'SEO Local'],
     image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1000',
   },
   {
     id: 'project-3',
-    title: 'Panel de Analítica y Control en Tiempo Real',
-    description: 'Un panel minimalista para monitorear el rendimiento de sistemas avanzados con visualización de datos en vivo.',
-    technologies: ['Next.js', 'Chart.js', 'Tailwind'],
+    title: 'Plataforma Web con Reservas en Línea',
+    description:
+      'Sitio web integral para negocios de servicios con agenda de citas integrada, catálogo de opciones y sección de preguntas frecuentes.',
+    technologies: ['Next.js', 'TypeScript', 'UI/UX'],
     image: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1000',
   },
 ];
 
 const techBadgeVariants: Record<string, string> = {
   'Next.js': 'primary',
-  'OpenAI': 'secondary',
-  'Tailwind': 'success',
+  'Tailwind CSS': 'success',
+  'Formspree': 'secondary',
   'React': 'primary',
-  'LangChain': 'warning',
-  'Chart.js': 'error',
+  'SEO Local': 'warning',
+  'TypeScript': 'error',
+  'UI/UX': 'secondary',
 };
 
 export default function Showcase() {
   return (
-    <section className="w-full bg-gray-50 dark:bg-gray-950 py-16 md:py-24">
+    <section id="portafolio" className="w-full bg-gray-50 dark:bg-gray-950 py-16 md:py-24">
       <Container maxWidth="7xl">
         <motion.div
           className="flex flex-col items-center gap-4 text-center mb-16"

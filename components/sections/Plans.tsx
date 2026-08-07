@@ -96,7 +96,7 @@ const handlePlanClick = (planName: string) => {
     }),
   );
   // Smooth scroll to contact section
-  const target = document.getElementById('contact');
+  const target = document.getElementById('contacto');
   if (target) {
     target.scrollIntoView({ behavior: 'smooth' });
   }
@@ -104,7 +104,7 @@ const handlePlanClick = (planName: string) => {
 
 export default function Plans() {
   return (
-    <section className="w-full bg-gray-950 py-16 md:py-24">
+    <section id="planes" className="w-full bg-gray-950 py-16 md:py-24">
       <Container maxWidth="7xl">
         <motion.div
           className="flex flex-col items-center gap-4 text-center mb-12"

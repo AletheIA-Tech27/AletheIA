@@ -116,7 +116,7 @@ export default function Estimator() {
   const estimate = calculateEstimate();
 
   const handleRequestProposal = () => {
-    const target = document.getElementById('contact');
+    const target = document.getElementById('contacto');
     if (target) {
       target.scrollIntoView({ behavior: 'smooth' });
     }

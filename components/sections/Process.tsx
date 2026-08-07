@@ -60,7 +60,7 @@ const ProcessStep = ({ step, index }: { step: ProcessStep; index: number }) => (
 
 export default function Process() {
   return (
-    <section className="w-full bg-white dark:bg-gray-950 py-16 md:py-24">
+    <section id="proceso" className="w-full bg-white dark:bg-gray-950 py-16 md:py-24">
       <Container maxWidth="7xl">
         <motion.div
           className="flex flex-col items-center gap-4 text-center mb-16"

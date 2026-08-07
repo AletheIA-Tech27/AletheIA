@@ -19,56 +19,62 @@ const welcomeMessage: Message = {
 };
 
 const botResponses: Record<string, string> = {
-  default:
-    'En AletheIA construimos soluciones de desarrollo web de alto rendimiento con Next.js, diseño minimalista premium y automatización de procesos a la medida. ¿Te gustaría saber más sobre alguno de nuestros servicios?',
-  nextjs:
-    'Desarrollamos sitios y aplicaciones Next.js ultra rápidos, escalables y optimizados para conversión. Utilizamos arquitectura limpia, ISR y Server Components para el máximo rendimiento.',
-  design:
-    'Nuestro enfoque de diseño minimalista se centra en interfaces geométricas, limpias y orientadas a la experiencia de usuario. Cada detalle está pensado para maximizar la conversión.',
-  automation:
-    'Integramos sistemas inteligentes: chatbots, agentes autónomos y workflows que automatizan procesos complejos. Conectamos OpenAI, LangChain y modelos propios para automatizar tu negocio.',
-  timeline:
-    'Típicamente entregamos una landing page o sitio corporativo de alta calidad en 1 a 3 semanas, según la complejidad y funciones requeridas.',
-  contact:
-    '¡Perfecto! Haz clic en "Comenzar proyecto" en cualquier sección de la página y nuestro equipo te contactará para una consulta gratuita.',
   pricing:
-    'Cada proyecto es único, pero nuestros desarrollos web arrancan desde soluciones esenciales hasta plataformas a la medida. ¿Te gustaría agendar una breve llamada para evaluar tu proyecto?',
-  technologies:
-    'Construimos con React, Next.js, TypeScript y Tailwind CSS para garantizar la máxima velocidad de carga, SEO impecable y seguridad.',
-  process:
-    'Definimos la arquitectura, creamos el diseño, programamos el sitio y te acompañamos durante el lanzamiento con soporte continuo.',
-  maintenance:
-    'Nos encargamos del despliegue, optimización de velocidad y mantenimiento técnico para que tú solo te preocupes por tu negocio.',
+    'Nuestros planes están diseñados para cada etapa de tu negocio: Plan Esencial ($2,500 MXN), Plan Profesional ($5,000 MXN) y Plan Empresa (Desde $8,000 MXN). Puedes ver el desglose en la sección de Planes o dejarnos tus datos en el formulario para una propuesta a la medida.',
+  timeline:
+    '¡Entregamos en tiempo récord! El Plan Esencial se entrega en 2-3 días hábiles, el Profesional en 5-7 días y el Plan Empresa según la complejidad del proyecto.',
+  contact:
+    'Puedes contactarnos directamente bajando a la sección de formulario al final de la página (#contacto) o enviándonos un mensaje directo. Te responderemos el mismo día.',
+  services:
+    'Nos especializamos en la creación de páginas web y landing pages profesionales, modernas, súper rápidas y optimizadas para vender en cualquier dispositivo (celular o computadora).',
+  greeting:
+    '¡Hola! 👋 ¿En qué te podemos ayudar hoy? Puedes preguntarme sobre nuestros servicios web, precios de los paquetes o tiempos de entrega.',
+  default:
+    'Para darte una atención personalizada sobre tu proyecto web, te invitamos a llenar el formulario al final de la página (#contacto) o revisar nuestra tabla de precios arriba.',
+};
+
+const keywordMap: Record<string, string[]> = {
+  pricing: [
+    'precio', 'precios', 'costo', 'costos', 'cuanto', 'cuánto', 'cotizar',
+    'cotizacion', 'cotización', 'tarifa', 'tarifas', 'cobran', 'valen',
+    'valor', 'paquete', 'paquetes',
+  ],
+  timeline: [
+    'tiempo', 'tiempos', 'tardan', 'tarda', 'demora', 'cuanto tardan',
+    'cuándo', 'entrega', 'dias', 'días', 'plazo', 'rapido', 'rápidos',
+  ],
+  contact: [
+    'contacto', 'contactar', 'whatsapp', 'correo', 'email', 'telefono',
+    'teléfono', 'hablar', 'asesor', 'humano', 'contratar', 'mensaje',
+    'escribir',
+  ],
+  services: [
+    'que hacen', 'qué hacen', 'servicio', 'servicios', 'landing', 'pagina',
+    'página', 'web', 'ecommerce', 'tienda', 'dominio', 'diseño', 'rediseño',
+  ],
+  greeting: [
+    'hola', 'buenas', 'buenos dias', 'buenas tardes', 'buenas noches',
+    'hey', 'saludos', 'inicio',
+  ],
 };
 
 const getBotResponse = (userMessage: string): string => {
   const msg = userMessage.toLowerCase();
-  if (msg.includes('precio') || msg.includes('costo') || msg.includes('cotiza') || msg.includes('presupuesto')) {
+
+  if (keywordMap.pricing.some((kw) => msg.includes(kw))) {
     return botResponses.pricing;
   }
-  if (msg.includes('tiempo') || msg.includes('plazo') || msg.includes('cuánto') || msg.includes('cuando') || msg.includes('entrega')) {
+  if (keywordMap.timeline.some((kw) => msg.includes(kw))) {
     return botResponses.timeline;
   }
-  if (msg.includes('tecnolog') || msg.includes('stack') || msg.includes('framework') || msg.includes('react') || msg.includes('next')) {
-    return botResponses.technologies;
-  }
-  if (msg.includes('proceso') || msg.includes('trabajo') || msg.includes('pasos') || msg.includes('etapas')) {
-    return botResponses.process;
-  }
-  if (msg.includes('mantenimiento') || msg.includes('hosting') || msg.includes('despliegue') || msg.includes('deploy')) {
-    return botResponses.maintenance;
-  }
-  if (msg.includes('next') || msg.includes('web') || msg.includes('sitio') || msg.includes('aplicación') || msg.includes('landing')) {
-    return botResponses.nextjs;
-  }
-  if (msg.includes('diseño') || msg.includes('ui') || msg.includes('ux') || msg.includes('interfaz')) {
-    return botResponses.design;
-  }
-  if (msg.includes('automatización') || msg.includes('automatiza') || msg.includes('chatbot') || msg.includes('sistema inteligente')) {
-    return botResponses.automation;
-  }
-  if (msg.includes('contacto') || msg.includes('contactar') || msg.includes('empezar') || msg.includes('inicio') || msg.includes('agendar')) {
+  if (keywordMap.contact.some((kw) => msg.includes(kw))) {
     return botResponses.contact;
+  }
+  if (keywordMap.services.some((kw) => msg.includes(kw))) {
+    return botResponses.services;
+  }
+  if (keywordMap.greeting.some((kw) => msg.includes(kw))) {
+    return botResponses.greeting;
   }
   return botResponses.default;
 };
